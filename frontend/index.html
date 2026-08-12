@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>RailAI - Smart Train Booking Advisor</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <div class="topbar-left">
+        🚆 Indian Railway Smart Advisor
+    </div>
+
+    <div class="topbar-right">
+        <span>Help</span>
+        <span>Contact</span>
+        <span class="live">● System Online</span>
+    </div>
+</div>
+
+
+<!-- NAVBAR -->
+<nav class="navbar">
+
+    <div class="logo">
+        <div class="logo-circle">🚆</div>
+
+        <div>
+            <strong>RailAI</strong>
+            <small>Smart Train Advisor</small>
+        </div>
+    </div>
+
+    <div class="nav-links">
+
+        <a class="active" href="#">Home</a>
+
+        <a href="#search">
+            Train Search
+        </a>
+
+        <a href="#ai">
+            AI Advisor
+        </a>
+
+        <a href="#">
+            PNR Status
+        </a>
+
+    </div>
+
+    <button
+    id="loginBtn"
+    class="login-btn"
+    type="button"
+>
+    Login
+</button>
+
+</nav>
+
+
+<!-- HERO -->
+<section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <div class="welcome">
+            🇮🇳 Welcome to RailAI
+        </div>
+
+        <h1>
+            Plan Your Journey
+            <br>
+            <span>Smartly.</span>
+        </h1>
+
+        <p>
+            Search trains, compare fares and let AI
+            find the best journey for you.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- SEARCH AREA -->
+<main id="search">
+
+    <section class="booking-card">
+
+        <!-- TABS -->
+        <div class="booking-tabs">
+
+            <button class="tab active">
+                🔍 Search Trains
+            </button>
+
+            <button class="tab">
+                📋 My Bookings
+            </button>
+
+            <button class="tab">
+                🎫 PNR Status
+            </button>
+
+        </div>
+
+
+        <!-- JOURNEY -->
+        <div class="booking-body">
+
+            <div class="booking-title">
+
+                <div>
+                    <small>
+                        PLAN YOUR JOURNEY
+                    </small>
+
+                    <h2>
+                        Book Your Train
+                    </h2>
+                </div>
+
+                <div class="secure">
+                    🔒 Secure Search
+                </div>
+
+            </div>
+
+
+            <!-- ROUTE -->
+            <div class="route-row">
+
+                <!-- FROM -->
+                <div class="field">
+
+                    <label>
+                        FROM
+                    </label>
+
+                    <div class="input">
+
+                        <span class="station-dot green"></span>
+
+                        <input
+                            id="sourceSearch"
+                            type="text"
+                            placeholder="Enter departure station"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+                    <input
+                        id="source"
+                        type="hidden"
+                    >
+
+                    <div
+                        id="sourceSuggestions"
+                        class="suggestions"
+                    ></div>
+
+                </div>
+
+
+                <!-- SWAP -->
+                <button
+                    class="swap"
+                    onclick="swapStations()"
+                >
+                    ⇄
+                </button>
+
+
+                <!-- TO -->
+                <div class="field">
+
+                    <label>
+                        TO
+                    </label>
+
+                    <div class="input">
+
+                        <span class="station-dot red"></span>
+
+                        <input
+                            id="destinationSearch"
+                            type="text"
+                            placeholder="Enter arrival station"
+                            autocomplete="off"
+                        >
+
+                    </div>
+
+                    <input
+                        id="destination"
+                        type="hidden"
+                    >
+
+                    <div
+                        id="destinationSuggestions"
+                        class="suggestions"
+                    ></div>
+
+                </div>
+
+            </div>
+
+
+            <!-- DETAILS -->
+            <div class="details-row">
+
+                <!-- DATE -->
+                <div class="field">
+
+                    <label>
+                        JOURNEY DATE
+                    </label>
+
+                    <div class="input">
+
+                        <span class="field-icon">
+                            📅
+                        </span>
+
+                        <input
+                            id="journeyDate"
+                            type="date"
+                        >
+
+                    </div>
+
+                </div>
+
+
+                <!-- CLASS -->
+                <div class="field">
+
+                    <label>
+                        CLASS
+                    </label>
+
+                    <div class="input">
+
+                        <span class="field-icon">
+                            💺
+                        </span>
+
+                        <select id="classType">
+
+                            <option value="">
+                                All Classes
+                            </option>
+
+                            <option value="AC">
+                                AC
+                            </option>
+
+                            <option value="Sleeper">
+                                Sleeper
+                            </option>
+
+                            <option value="General">
+                                General
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUOTA -->
+                <div class="field">
+
+                    <label>
+                        QUOTA
+                    </label>
+
+                    <div class="input">
+
+                        <span class="field-icon">
+                            🎟️
+                        </span>
+
+                        <select id="quota">
+
+                            <option>
+                                General
+                            </option>
+
+                            <option>
+                                Tatkal
+                            </option>
+
+                            <option>
+                                Ladies
+                            </option>
+
+                            <option>
+                                Senior Citizen
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SEARCH -->
+            <button
+                id="searchBtn"
+                class="main-search"
+            >
+
+                <span>🔍</span>
+
+                Search Trains
+
+            </button>
+
+
+            <div id="searchMessage"></div>
+
+            <div
+                id="trainResults"
+                class="results"
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+    <section class="features">
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                🔍
+            </div>
+
+            <div>
+                <h3>
+                    Smart Search
+                </h3>
+
+                <p>
+                    Find trains by station,
+                    class and route.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                🤖
+            </div>
+
+            <div>
+                <h3>
+                    AI Recommendation
+                </h3>
+
+                <p>
+                    Get intelligent train
+                    recommendations.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">
+                💰
+            </div>
+
+            <div>
+                <h3>
+                    Compare Fares
+                </h3>
+
+                <p>
+                    Find options matching
+                    your budget.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- AI -->
+    <section
+        id="ai"
+        class="ai-section"
+    >
+
+        <div class="ai-heading">
+
+            <div class="ai-logo">
+                ✨
+            </div>
+
+            <div>
+
+                <small>
+                    AI POWERED
+                </small>
+
+                <h2>
+                    Smart Train Advisor
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <p>
+            Not sure which train to choose?
+            Tell our AI your preferences and
+            we'll recommend the best option.
+        </p>
+
+
+        <div class="ai-grid">
+
+            <!-- FROM -->
+            <div class="field">
+
+                <label>
+                    FROM
+                </label>
+
+                <div class="input">
+
+                    <span class="station-dot green"></span>
+
+                    <input
+                        id="aiSourceSearch"
+                        type="text"
+                        placeholder="Departure station"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+                <input
+                    id="aiSource"
+                    type="hidden"
+                >
+
+                <div
+                    id="aiSourceSuggestions"
+                    class="suggestions"
+                ></div>
+
+            </div>
+
+
+            <!-- TO -->
+            <div class="field">
+
+                <label>
+                    TO
+                </label>
+
+                <div class="input">
+
+                    <span class="station-dot red"></span>
+
+                    <input
+                        id="aiDestinationSearch"
+                        type="text"
+                        placeholder="Arrival station"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+                <input
+                    id="aiDestination"
+                    type="hidden"
+                >
+
+                <div
+                    id="aiDestinationSuggestions"
+                    class="suggestions"
+                ></div>
+
+            </div>
+
+
+            <!-- BUDGET -->
+            <div class="field">
+
+                <label>
+                    MAX BUDGET
+                </label>
+
+                <div class="input">
+
+                    <span class="field-icon">
+                        ₹
+                    </span>
+
+                    <input
+                        id="budget"
+                        type="number"
+                        placeholder="Example: 2000"
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- PREFERENCE -->
+            <div class="field">
+
+                <label>
+                    PREFERENCE
+                </label>
+
+                <div class="input">
+
+                    <span class="field-icon">
+                        ⭐
+                    </span>
+
+                    <select id="preference">
+
+                        <option value="best">
+                            Best Overall
+                        </option>
+
+                        <option value="cheapest">
+                            Cheapest
+                        </option>
+
+                        <option value="fastest">
+                            Fastest
+                        </option>
+
+                        <option value="rating">
+                            Highest Rated
+                        </option>
+
+                    </select>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <button
+            id="aiBtn"
+            class="ai-button"
+        >
+            ✨ Find Best Train For Me
+        </button>
+
+
+        <div id="aiMessage"></div>
+
+        <div
+            id="aiResults"
+            class="results"
+        ></div>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-main">
+
+        <div class="footer-logo">
+            🚆 RailAI
+        </div>
+
+        <p>
+            AI-powered railway journey assistant
+        </p>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        © 2026 RailAI
+        · Smart Train Ticket Advisor
+
+    </div>
+
+</footer>
+<script>
+
+const savedUser =
+    localStorage.getItem(
+        "railai_user"
+    );
+
+
+const loginBtn =
+    document.getElementById(
+        "loginBtn"
+    );
+
+
+if (loginBtn) {
+
+    if (savedUser) {
+
+        const user =
+            JSON.parse(savedUser);
+
+
+        loginBtn.textContent =
+            user.name;
+
+
+        loginBtn.onclick =
+            function () {
+
+                const logout =
+                    confirm(
+                        "Logout from RailAI?"
+                    );
+
+
+                if (logout) {
+
+                    localStorage.removeItem(
+                        "railai_token"
+                    );
+
+                    localStorage.removeItem(
+                        "railai_user"
+                    );
+
+                    window.location.reload();
+
+                }
+
+            };
+
+    } else {
+
+        loginBtn.onclick =
+            function () {
+
+                window.location.href =
+                    "login.html";
+
+            };
+
+    }
+
+}
+
+</script>
+
+<script src="script.js?v=20"></script>
+
+</body>
+</html>

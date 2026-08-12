@@ -1,0 +1,619 @@
+[
+  {
+    "train_number": "12301",
+    "stations": [
+      {
+        "code": "HWH",
+        "arrival": null,
+        "departure": "16:50",
+        "day": 1
+      },
+      {
+        "code": "PNBE",
+        "arrival": "22:25",
+        "departure": "22:35",
+        "day": 1
+      },
+      {
+        "code": "NDLS",
+        "arrival": "10:00",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12313",
+    "stations": [
+      {
+        "code": "SDAH",
+        "arrival": null,
+        "departure": "16:50",
+        "day": 1
+      },
+      {
+        "code": "PNBE",
+        "arrival": "23:00",
+        "departure": "23:10",
+        "day": 1
+      },
+      {
+        "code": "NDLS",
+        "arrival": "10:00",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12311",
+    "stations": [
+      {
+        "code": "HWH",
+        "arrival": null,
+        "departure": "19:40",
+        "day": 1
+      },
+      {
+        "code": "PNBE",
+        "arrival": "02:30",
+        "departure": "02:40",
+        "day": 2
+      },
+      {
+        "code": "NDLS",
+        "arrival": "09:00",
+        "departure": null,
+        "day": 3
+      }
+    ]
+  },
+
+  {
+    "train_number": "12321",
+    "stations": [
+      {
+        "code": "HWH",
+        "arrival": null,
+        "departure": "21:55",
+        "day": 1
+      },
+      {
+        "code": "BBS",
+        "arrival": "03:30",
+        "departure": "03:40",
+        "day": 2
+      },
+      {
+        "code": "CSMT",
+        "arrival": "04:00",
+        "departure": null,
+        "day": 3
+      }
+    ]
+  },
+
+  {
+    "train_number": "12860",
+    "stations": [
+      {
+        "code": "HWH",
+        "arrival": null,
+        "departure": "14:05",
+        "day": 1
+      },
+      {
+        "code": "BBS",
+        "arrival": "21:00",
+        "departure": "21:10",
+        "day": 1
+      },
+      {
+        "code": "CSMT",
+        "arrival": "20:45",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12333",
+    "stations": [
+      {
+        "code": "HWH",
+        "arrival": null,
+        "departure": "08:15",
+        "day": 1
+      },
+      {
+        "code": "PNBE",
+        "arrival": "14:30",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "13185",
+    "stations": [
+      {
+        "code": "SDAH",
+        "arrival": null,
+        "departure": "18:30",
+        "day": 1
+      },
+      {
+        "code": "PNBE",
+        "arrival": "01:20",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12302",
+    "stations": [
+      {
+        "code": "NDLS",
+        "arrival": null,
+        "departure": "17:00",
+        "day": 1
+      },
+      {
+        "code": "PNBE",
+        "arrival": "02:30",
+        "departure": "02:40",
+        "day": 2
+      },
+      {
+        "code": "HWH",
+        "arrival": "10:10",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12322",
+    "stations": [
+      {
+        "code": "CSMT",
+        "arrival": null,
+        "departure": "21:10",
+        "day": 1
+      },
+      {
+        "code": "BBS",
+        "arrival": "15:00",
+        "departure": "15:10",
+        "day": 2
+      },
+      {
+        "code": "HWH",
+        "arrival": "04:30",
+        "departure": null,
+        "day": 3
+      }
+    ]
+  },
+
+  {
+    "train_number": "12334",
+    "stations": [
+      {
+        "code": "PNBE",
+        "arrival": null,
+        "departure": "15:00",
+        "day": 1
+      },
+      {
+        "code": "HWH",
+        "arrival": "21:15",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12013",
+    "stations": [
+      {
+        "code": "NDLS",
+        "arrival": null,
+        "departure": "16:30",
+        "day": 1
+      },
+      {
+        "code": "ASR",
+        "arrival": "22:45",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12317",
+    "stations": [
+      {
+        "code": "NDLS",
+        "arrival": null,
+        "departure": "07:20",
+        "day": 1
+      },
+      {
+        "code": "ASR",
+        "arrival": "15:30",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12318",
+    "stations": [
+      {
+        "code": "ASR",
+        "arrival": null,
+        "departure": "06:00",
+        "day": 1
+      },
+      {
+        "code": "NDLS",
+        "arrival": "14:20",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12986",
+    "stations": [
+      {
+        "code": "NDLS",
+        "arrival": null,
+        "departure": "06:00",
+        "day": 1
+      },
+      {
+        "code": "JP",
+        "arrival": "10:30",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12985",
+    "stations": [
+      {
+        "code": "JP",
+        "arrival": null,
+        "departure": "17:30",
+        "day": 1
+      },
+      {
+        "code": "NDLS",
+        "arrival": "22:00",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12420",
+    "stations": [
+      {
+        "code": "NDLS",
+        "arrival": null,
+        "departure": "22:00",
+        "day": 1
+      },
+      {
+        "code": "LKO",
+        "arrival": "06:30",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12419",
+    "stations": [
+      {
+        "code": "LKO",
+        "arrival": null,
+        "departure": "21:30",
+        "day": 1
+      },
+      {
+        "code": "NDLS",
+        "arrival": "06:00",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12560",
+    "stations": [
+      {
+        "code": "NDLS",
+        "arrival": null,
+        "departure": "18:30",
+        "day": 1
+      },
+      {
+        "code": "BSBS",
+        "arrival": "06:00",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12559",
+    "stations": [
+      {
+        "code": "BSBS",
+        "arrival": null,
+        "departure": "19:00",
+        "day": 1
+      },
+      {
+        "code": "NDLS",
+        "arrival": "06:30",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12127",
+    "stations": [
+      {
+        "code": "CSMT",
+        "arrival": null,
+        "departure": "06:40",
+        "day": 1
+      },
+      {
+        "code": "PUNE",
+        "arrival": "10:00",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12128",
+    "stations": [
+      {
+        "code": "PUNE",
+        "arrival": null,
+        "departure": "17:55",
+        "day": 1
+      },
+      {
+        "code": "CSMT",
+        "arrival": "21:15",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12607",
+    "stations": [
+      {
+        "code": "MAS",
+        "arrival": null,
+        "departure": "06:00",
+        "day": 1
+      },
+      {
+        "code": "SBC",
+        "arrival": "10:30",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12608",
+    "stations": [
+      {
+        "code": "SBC",
+        "arrival": null,
+        "departure": "15:00",
+        "day": 1
+      },
+      {
+        "code": "MAS",
+        "arrival": "19:30",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12759",
+    "stations": [
+      {
+        "code": "MAS",
+        "arrival": null,
+        "departure": "18:10",
+        "day": 1
+      },
+      {
+        "code": "SC",
+        "arrival": "06:00",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12760",
+    "stations": [
+      {
+        "code": "SC",
+        "arrival": null,
+        "departure": "17:00",
+        "day": 1
+      },
+      {
+        "code": "MAS",
+        "arrival": "05:00",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12801",
+    "stations": [
+      {
+        "code": "BBS",
+        "arrival": null,
+        "departure": "05:30",
+        "day": 1
+      },
+      {
+        "code": "HWH",
+        "arrival": "13:00",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12802",
+    "stations": [
+      {
+        "code": "HWH",
+        "arrival": null,
+        "departure": "14:00",
+        "day": 1
+      },
+      {
+        "code": "BBS",
+        "arrival": "21:30",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "18615",
+    "stations": [
+      {
+        "code": "HWH",
+        "arrival": null,
+        "departure": "07:30",
+        "day": 1
+      },
+      {
+        "code": "RNC",
+        "arrival": "14:30",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "18616",
+    "stations": [
+      {
+        "code": "RNC",
+        "arrival": null,
+        "departure": "15:30",
+        "day": 1
+      },
+      {
+        "code": "HWH",
+        "arrival": "22:30",
+        "departure": null,
+        "day": 1
+      }
+    ]
+  },
+
+  {
+    "train_number": "12310",
+    "stations": [
+      {
+        "code": "NDLS",
+        "arrival": null,
+        "departure": "17:15",
+        "day": 1
+      },
+      {
+        "code": "PNBE",
+        "arrival": "07:30",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12309",
+    "stations": [
+      {
+        "code": "PNBE",
+        "arrival": null,
+        "departure": "19:00",
+        "day": 1
+      },
+      {
+        "code": "NDLS",
+        "arrival": "09:30",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  },
+
+  {
+    "train_number": "12837",
+    "stations": [
+      {
+        "code": "HWH",
+        "arrival": null,
+        "departure": "22:30",
+        "day": 1
+      },
+      {
+        "code": "PURI",
+        "arrival": "06:30",
+        "departure": null,
+        "day": 2
+      }
+    ]
+  }
+]
